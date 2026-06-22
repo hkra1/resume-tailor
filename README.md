@@ -2,4 +2,6 @@
 
 Tailors resumes and cover letters using profile + job data.
 
-Outputs professional PDF/DOCX.
+## Features
+- DOCX/PDF generation
+- Keyword matching
