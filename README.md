@@ -1,2 +1,5 @@
-# resume-tailor
-Tailor resumes, cover letters based on profile and job data
+# Resume Tailor
+
+Tailors resumes and cover letters using profile + job data.
+
+Outputs professional PDF/DOCX.
